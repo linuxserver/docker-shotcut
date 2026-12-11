@@ -97,6 +97,7 @@ init_diagram: |
   "shotcut:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "11.12.26:", desc: "Fix file picker by setting XDG_DATA_DIRS in env."}
   - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "30.03.26:", desc: "Make Wayland default disable with PIXELFLUX_WAYLAND=false."}
   - {date: "05.02.26:", desc: "Disable gamepad interposer."}
