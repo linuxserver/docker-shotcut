@@ -12,7 +12,8 @@ LABEL maintainer="aptalca"
 ENV \
   HOME="/config" \
   TITLE="Shotcut" \
-  PIXELFLUX_WAYLAND=true
+  PIXELFLUX_WAYLAND=true \
+  XDG_DATA_DIRS="/usr/local/share:/usr/share"
 
 RUN \
   echo "**** add icon ****" && \
